@@ -1,0 +1,27 @@
+name: Feature request
+description: Propose a user outcome and testable change
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and user outcome
+      description: What user problem should be solved?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: List observable, testable outcomes.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Data, API, security, and operational impact
+      description: Note known risks and open decisions; do not include sensitive data.
+    validations:
+      required: true
